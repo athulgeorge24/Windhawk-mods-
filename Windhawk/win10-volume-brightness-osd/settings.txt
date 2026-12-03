@@ -1,0 +1,8 @@
+timeoutMs: 1500
+suppressNative: 1
+captureVolumeKeys: 1
+brightnessEnabled: 1
+brightnessTrigger: change
+externalHotkeys: 0
+externalStep: 10
+useSystemAccent: 1

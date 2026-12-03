@@ -1,0 +1,7 @@
+alignment: right
+confirm_before_action: 0
+buttons:
+  - sleep
+  - signout
+  - restart
+  - shutdown

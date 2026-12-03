@@ -1,0 +1,7 @@
+monitor: 0
+monitorInterfaceName: ''
+horizontalPlacement: center
+horizontalDistanceFromScreenEdge: 0
+verticalPlacement: bottom
+verticalDistanceFromScreenEdge: 0
+animationDirection: automatic

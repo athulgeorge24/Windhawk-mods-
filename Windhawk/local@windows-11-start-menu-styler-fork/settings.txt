@@ -1,0 +1,15 @@
+theme: Oversimplified&Accentuated
+disableNewStartMenuLayout: forceNewLayout
+styleConstants:
+  - ''
+controlStyles:
+  - target: Border#AcrylicBorder
+    styles:
+      - Background:=<SolidColorBrush Color="#202020"/>
+themeResourceVariables:
+  - ''
+webContentStyles:
+  - target: ''
+    styles:
+      - ''
+webContentCustomJs: ''

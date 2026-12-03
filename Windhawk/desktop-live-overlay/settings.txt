@@ -1,0 +1,33 @@
+topLine:
+  text: '%time%'
+  fontSize: 75
+  textColor: '#ffffff'
+  fontFamily: Numerino
+  fontWeight: Normal
+  fontStyle: ''
+bottomLine:
+  text: '%weekday%%n%%date%%n%STAY LOCKED IN'
+  fontSize: 32
+  textColor: '#ffffff'
+  fontFamily: Fantini
+  fontWeight: SemiBold
+  fontStyle: ''
+showSeconds: 0
+timeFormat: ' HH'':'' mm'
+dateFormat: ''
+refreshInterval: 1
+gpuAdapterName: ''
+background:
+  enabled: 0
+  color: '#000000000'
+  padding: 20
+  cornerRadius: 8
+  blur: 0
+  borderSize: 0
+  borderColor: '#C0FFFFFF'
+verticalPosition: 10
+horizontalPosition: 50
+monitor: 1
+weatherLocation: ''
+weatherFormat: '%c %t'
+weatherUnits: autoDetect

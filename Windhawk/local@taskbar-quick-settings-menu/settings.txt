@@ -1,0 +1,10 @@
+position: top
+separator: 1
+allDisplaysItem: 1
+widgetsItem: 1
+searchItem: 1
+taskViewItem: 1
+alignmentMenu: 1
+positionMenu: 1
+primaryDisplayMenu: 1
+restartExplorerItem: 1

@@ -1,0 +1,7 @@
+lines:
+  - text: '"Aut inveniam viam aut faciam."'
+    title: 0
+    bold: 1
+    align: top
+fontSize: 16
+classic: 0

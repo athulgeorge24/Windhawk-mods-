@@ -1,0 +1,92 @@
+appearance:
+  language: auto
+  textScale: 100
+  textColor: auto
+  showKeyHints: 1
+  useCustomMenuSize: 0
+  menuWidth: 660
+  menuHeight: 660
+search:
+  learnFavorites: 1
+  searchDebounceMs: 0
+  enableAlternativeShortcut: 0
+  shortcutModifiers: alt
+  shortcutKey: '0x20'
+  maxAppResults: 6
+files:
+  hideFilesPanel: 0
+  filePreview: 1
+  animatePreview: 1
+  recordRunHistory: 0
+  filterNoisyPaths: 1
+  excludedPaths:
+    - \node_modules\
+    - \.git\
+    - \.gradle\
+    - \appdata\local\temp\
+    - \appdata\local\packages\
+    - \__pycache__\
+    - \.venv\
+    - \site-packages\
+    - \.cache\
+    - \build\intermediates\
+    - \obj\debug\
+    - \obj\release\
+    - \windows\winsxs\
+    - \windows\servicing\
+  maxFileResults: 12
+commands:
+  weatherName: weather
+  moneyName: money
+  cryptoName: crypto
+  ipName: ip
+  usageName: usage
+  speedName: speedtest
+  servicesName: services
+  installedName: all
+  weatherPastDays: '2'
+  weatherFutureDays: '5'
+  weatherLocations:
+    - ''
+  currencyList:
+    - EUR
+    - GBP
+    - 100 USD > EUR
+  cryptoList:
+    - BTC
+    - ETH
+    - SOL
+online:
+  offlineMode: 1
+  weatherLocation: auto
+  weatherUnits: auto
+  quoteCurrency: USD
+web:
+  defaultSearchUrl: https://duckduckgo.com/?q={q}
+  webShortcuts:
+    - prefix: yt
+      name: YouTube
+      url: https://www.youtube.com/results?search_query={q}
+    - prefix: gh
+      name: GitHub
+      url: https://github.com/search?q={q}
+    - prefix: w
+      name: Wikipedia
+      url: https://en.wikipedia.org/wiki/Special:Search?search={q}
+    - prefix: r
+      name: Reddit
+      url: https://www.reddit.com/search/?q={q}
+customCommands:
+  - name: ''
+    icon: ''
+    shell: cmd
+    shellExecutable: ''
+    shellArguments: '-c {command}'
+    hideTerminal: 0
+    command: ''
+unitConversions:
+  - fromUnit: px
+    toUnit: em
+    formula: x / 16
+    category: CSS
+    reciprocal: 1

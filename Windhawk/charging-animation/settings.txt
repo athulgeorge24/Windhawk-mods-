@@ -1,0 +1,30 @@
+BackgroundEffect:
+  WhenPluggedIn: 1
+  WhenUnplugged: 1
+  Animation: ripple
+  PluggedInColor: accent
+  PluggedInCustomColor: '#4285F4'
+  UnpluggedColor: accent
+  UnpluggedCustomColor: '#EA4335'
+  UnplugDirection: reverse
+  Origin: bottom
+  Strength: 16
+  Duration: 1650
+  Motion: smooth
+  Opacity: 100
+  Dim: 0
+Sounds:
+  WhenPluggedIn: ''
+  WhenUnplugged: ''
+StatsPanel:
+  WhenPluggedIn: 1
+  WhenUnplugged: 1
+  Style: pineapple
+  Position: ripple
+  AccentColor: ripple
+  CustomAccentColor: '#4285F4'
+  Details: 1
+  Duration: 4000
+  Opacity: 100
+  FontSize: 20
+QuietMode: 0

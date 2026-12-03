@@ -1,0 +1,71 @@
+submenu:
+  enabled: 1
+  label: System Utilities
+  glyph: E712
+  placement: top
+restartExplorer:
+  enabled: 1
+  inSubmenu: 1
+  label: Restart Explorer
+cleanTemp:
+  enabled: 1
+  inSubmenu: 1
+  label: Clean Temp
+  cleanRecycleBin: 0
+  showCard: 1
+reduceMemory:
+  enabled: 1
+  inSubmenu: 1
+  label: Reduce Memory
+  showCard: 1
+restartGpu:
+  enabled: 1
+  inSubmenu: 1
+  label: Restart Graphics Driver
+getIp:
+  enabled: 1
+  inSubmenu: 1
+  label: Get IP Address
+  queryPublicIp: 0
+  copyToClipboard: 0
+rebuildCache:
+  enabled: 1
+  inSubmenu: 1
+  label: Rebuild Icon & Thumbnail Cache
+  showCard: 1
+flushDns:
+  enabled: 1
+  inSubmenu: 1
+  label: Clean DNS Cache
+  showCard: 1
+items:
+  - name: Terminal
+    command: wt.exe
+    arguments: ''
+    icon: E756
+    runAsAdmin: 0
+    hideWindow: 0
+  - name: Control Panel
+    command: control.exe
+    arguments: ''
+    icon: E770
+    runAsAdmin: 0
+    hideWindow: 0
+customPlacement: bottom
+customSeparator: 1
+customSubmenuName: ''
+customSubmenuIcon: E71D
+cleanRecycleBin: 0
+copyIpToClipboard: 1
+notifyCleanTemp: 1
+notifyFlushDns: 1
+showCleanTemp: 1
+showFlushDns: 1
+showGetIp: 1
+showRestartExplorer: 0
+showRestartGpu: 1
+textCleanTemp: Temp
+textFlushDns: DNS Cache
+textGetIp: IP
+textRestartExplorer: Restart Explorer
+textRestartGpu: Graphics Driver

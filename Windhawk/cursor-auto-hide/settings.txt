@@ -1,0 +1,3 @@
+idleSeconds: 1
+toggleHotkey: ''
+recordHotkey: 0

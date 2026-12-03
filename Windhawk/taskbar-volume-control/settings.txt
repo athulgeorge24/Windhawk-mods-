@@ -1,0 +1,14 @@
+volumeIndicator: win11
+scrollArea: taskbar
+additionalScrollRegions: ''
+middleClickToMute: 1
+ctrlScrollVolumeChange: 0
+scrollAnywhereKeys:
+  shift: 0
+  ctrl: 0
+  alt: 0
+  win: 0
+fullScreenScrolling: disabled
+noAutomaticMuteToggle: 0
+volumeChangeStep: 2
+oldTaskbarOnWin11: 0

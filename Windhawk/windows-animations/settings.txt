@@ -1,0 +1,24 @@
+minimize_restore:
+  minimize_animation: 1
+  restore_animation: 1
+  launch_animation: 1
+  random_effect: 0
+  effect_style: genie
+  duration_ms: 360
+  unhide_taskbar: 0
+  unhide_duration_ms: 450
+  show_desktop_top_window_only: 0
+  gpu_acceleration: 1
+close:
+  close_animation: 1
+  hide_as_close: 0
+  random_effect: 0
+  effect_style: tv_off
+  duration_ms: 630
+  shatter_block_size: 5
+  gpu_acceleration: 1
+window_switch:
+  switch_animation: 1
+  duration_ms: 200
+diagnostics:
+  performance_telemetry: 0

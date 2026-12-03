@@ -1,0 +1,3 @@
+autoHideEnabled: 1
+autoHideDelay: 1
+animationDuration: 250

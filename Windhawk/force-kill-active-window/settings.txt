@@ -1,0 +1,6 @@
+kill_key: F4
+req_ctrl: 1
+req_alt: 1
+req_shift: 0
+req_win: 0
+protected_apps: devenv.exe, winword.exe, excel.exe, explorer.exe

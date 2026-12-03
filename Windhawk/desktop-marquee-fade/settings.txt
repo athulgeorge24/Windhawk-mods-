@@ -1,0 +1,9 @@
+speed: 100
+duration: 300
+initial_alpha: 90
+auto_calc_opacity: 0
+accelerate_if_covered: 1
+single_instance: 0
+use_custom_color: 0
+custom_fill_color: 8C8C8C
+custom_border_color: B4B4B4

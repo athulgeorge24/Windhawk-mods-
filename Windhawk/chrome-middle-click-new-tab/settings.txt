@@ -1,0 +1,2 @@
+onlyNextToTabs: 1
+edgeVerticalTabs: 1

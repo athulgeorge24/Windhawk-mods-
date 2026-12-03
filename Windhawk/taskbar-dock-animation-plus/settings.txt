@@ -1,0 +1,11 @@
+AnimationType: 0
+MaxScale: 140
+EffectRadius: 200
+SpacingFactor: 60
+BounceDelay: 300
+FocusDuration: 100
+DisableVerticalBounce: 1
+TaskbarLabelsMode: 1
+ExcludeSystemButtonsMode: 0
+LerpSpeed: 10
+DisableBounce: 0

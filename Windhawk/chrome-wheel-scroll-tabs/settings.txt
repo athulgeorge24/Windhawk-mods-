@@ -1,0 +1,6 @@
+reverseScrollingDirection: 0
+horizontalScrolling: 0
+throttleMs: 0
+scrollAreaLimit:
+  pixelsFromTop: 0
+  pixelsFromLeft: 0

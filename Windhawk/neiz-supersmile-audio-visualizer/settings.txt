@@ -1,0 +1,146 @@
+Visualizer:
+  enabled: 1
+  hideWhenNoMediaPlaying: 1
+  hideWhenTargetApplicationNotRunning: 0
+  barCount: 32
+  barWidth: 7
+  barSpacing: 3
+  orientation: bottom_up
+  interpolationMode: catmull_rom
+  barShape: wave
+  mirroredVisualizer: 0
+  Circular:
+    circleRadius: 250
+    circleStartAngle: -90
+  positionX: 800
+  positionY: 1000
+  maxBarHeight: 100
+  minBarHeight: 0
+Performance:
+  targetMonitor: 0
+  targetFps: 0
+Audio:
+  Source:
+    audioSource: system
+    audioApplicationName: ''
+  sensitivity: 65
+  AutoGain:
+    autoGainEnabled: 1
+    autoGainStrength: 90
+  Dynamics:
+    attackSpeed: 40
+    decaySpeed: 16
+    cavaSmoothingEnabled: 1
+    cavaNoiseReduction: 5
+Appearance:
+  Style:
+    barStyle: battery
+    cornerRadius: 6
+    pointedSharpness: 50
+    curveWidth: 800
+    segmentSpacing: 3
+    segmentHeight: 5
+    borderEnabled: 0
+    borderThickness: 1
+  Colors:
+    animateAlbumAccent: 1
+    colorMode: solid_album
+    colorHex: ''
+    gradientColorHex: ''
+    borderMode: solid
+    borderColorHex: '#FFFFFF'
+    borderGradientColorHex: '#00B4FF'
+    gradientCurveEnabled: 0
+    gradientCurve: 0
+    glassHighlight: 65
+  Opacity:
+    acrylicOpacity: 70
+    dynamicAcrylicMinOpacity: 20
+    opacityCurveEnabled: 0
+    opacityCurve: 0
+  Background:
+    backgroundEnabled: 0
+    backgroundMode: album
+    backgroundColorHex: '#7C68E8'
+    backgroundGradientColorHex: '#A98CFF'
+    backgroundOpacity: 65
+    backgroundCornerRadius: 12
+    backgroundPadding: 8
+    backgroundHeightAdjustment: 0
+    backgroundBlurRadius: 12
+    backgroundBorderEnabled: 0
+    backgroundBorderMode: solid_album
+    backgroundBorderThickness: 1
+    backgroundBorderColorHex: '#808080'
+    backgroundBorderGradientColorHex: '#C0C0C0'
+    backgroundBorderOpacity: 100
+Lyrics:
+  enabled: 0
+  limitBars: 0
+  unavailableBehavior: fallback
+  unavailableText: ''
+  showArtist: 0
+  showTitle: 0
+  showLyrics: 0
+  textAlignment: center
+  focusY: 20
+  positionX: 1300
+  positionY: 300
+  width: 520
+  height: 900
+  fontSize: 22
+  artistFont: consolas
+  lyricsFont: verdana
+  linesAbove: 5
+  linesBelow: 5
+  longLineWrapEnabled: 1
+  useLocalLrcFiles: 0
+  localLrcFolder: ''
+  opacity: 90
+  backgroundEnabled: 0
+  backgroundMode: solid
+  backgroundColorHex: '#101012'
+  backgroundGradientColorHex: '#2D2D2D'
+  backgroundOpacity: 65
+  rounding: 14
+  borderEnabled: 0
+  borderMode: solid_album
+  borderThickness: 1
+  borderColorHex: '#808080'
+  borderGradientColorHex: '#C0C0C0'
+  borderOpacity: 100
+AlbumWidget:
+  enabled: 0
+  attachment: separate
+  width: 180
+  height: 180
+  quality: standard
+  cornerRadius: 14
+  opacity: 88
+  gap: 12
+  maxDistance: 180
+PlayerMenu:
+  showMediaEqTrayButton: 0
+  trayButtonPosition: left_of_language
+  TrayMouseActions:
+    trayLeftClickAction: toggle_player
+    trayMiddleClickAction: play_pause
+    trayRightClickAction: toggle_player
+    trayWheelUpAction: volume_up
+    trayWheelDownAction: volume_down
+  playerPopupStyle: system
+Advanced:
+  debugMode: 0
+  desktopPlacement: behind_icons_transparent
+  ForegroundImage:
+    imagePath: ''
+    imageX: 0
+    imageY: 0
+    imageWidth: 0
+    imageHeight: 0
+  CursorInteraction:
+    dynamicWidthEnabled: 0
+    dynamicWidthRadiusX: 60
+    dynamicWidthRadiusY: 60
+    dynamicWidthMaxBonus: 5
+  showMediaEqTrayButton: 1

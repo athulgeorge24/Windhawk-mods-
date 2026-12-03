@@ -1,0 +1,8 @@
+width: 400
+height: 500
+closeWhenFocusIsLost: 1
+closeButton: 0
+hideFromTaskbar: 1
+moveNotifications: 1
+animation: slideAndFade
+animations: 1
