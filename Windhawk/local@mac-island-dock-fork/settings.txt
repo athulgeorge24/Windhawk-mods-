@@ -1,0 +1,38 @@
+taskbarMode: windows
+windowsHideTray: 0
+showIsland: 1
+calendarIcs:
+  - ''
+hiding:
+  autoHide: 0
+  hideWhen: mouseAway
+  showDelay: 0
+  revealHeight: 0
+  hideDelay: 400
+  showDuration: 260
+  hideDuration: 220
+  fullscreenGuard: 1
+icons:
+  magnification: 170
+  magnificationRange: 150
+  onlyApps: 0
+  bounceOnLaunch: 1
+  keepOpenOnLaunch: 1
+  keepOpenDuration: 1500
+dock:
+  iconSize: 32
+  iconGap: 8
+  bottomGap: 2
+  cornerRadius: 22
+  maxWidth: 0
+  background: 1
+  backgroundOpacity: 50
+  dotIndicator: 1
+  separator: 0
+  attentionMode: icon
+  hideTray: 0
+animations:
+  enabled: 1
+  level: all
+  speed: 125
+  frameRate: screen
